@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Galería responsiva</title>
+	<link rel="stylesheet" href="css/styles.css">
+	<script defer src="js/gallery.js"></script>
+</head>
+<body>
+	<header class="site-header">
+		<div class="header-inner">
+			<h1>Galería responsiva</h1>
+			<p class="lead">Imágenes optimizadas con <code>srcset</code> y <code>&lt;picture&gt;</code>. Haz clic para ampliar.</p>
+		</div>
+	</header>
+
+	<main>
+		<!-- Template para cada tarjeta; será clonado por JS -->
+		<template id="cardTemplate">
+			<article class="card" tabindex="0">
+				<picture>
+					<source type="image/webp">
+					<img class="thumb" loading="lazy" alt="">
+				</picture>
+				<div class="meta">
+					<div class="title"></div>
+					<div class="subtitle"></div>
+				</div>
+			</article>
+		</template>
+
+		<section id="gallery" class="gallery" aria-label="Galería de imágenes"></section>
+	</main>
+
+	<div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+		<button id="modalClose" class="modal-close" aria-label="Cerrar">✕</button>
+		<button id="modalPrev" class="modal-nav modal-prev" aria-label="Anterior">‹</button>
+		<button id="modalNext" class="modal-nav modal-next" aria-label="Siguiente">›</button>
+		<div class="modal-content">
+			<figure>
+				<picture id="modalPicture"></picture>
+				<figcaption id="modalCaption"></figcaption>
+			</figure>
+		</div>
+	</div>
+</body>
+</html>
+

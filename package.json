@@ -1,0 +1,15 @@
+{
+  "name": "p4.2_gallery",
+  "version": "1.0.0",
+  "description": "El objetivo de esta práctica es crear una galería de imágenes responsiva y optimizada para dispositivos modernos. Los alumnos deberán realizar los siguientes pasos:",
+  "main": "adv_img_resize.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

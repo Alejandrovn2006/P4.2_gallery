@@ -1,0 +1,508 @@
+{
+  "images": [
+    {
+      "name": "Balon",
+      "original": "Balon.jpg",
+      "description": "Balon",
+      "variants": [
+        {
+          "label": "small",
+          "density": "1x",
+          "width": 320,
+          "webp": "Balon-small-1x.webp",
+          "fallback": "Balon-small-1x.jpg"
+        },
+        {
+          "label": "small",
+          "density": "2x",
+          "width": 640,
+          "webp": "Balon-small-2x.webp",
+          "fallback": "Balon-small-2x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "1x",
+          "width": 640,
+          "webp": "Balon-medium-1x.webp",
+          "fallback": "Balon-medium-1x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "2x",
+          "width": 1280,
+          "webp": "Balon-medium-2x.webp",
+          "fallback": "Balon-medium-2x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "1x",
+          "width": 1280,
+          "webp": "Balon-large-1x.webp",
+          "fallback": "Balon-large-1x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "2x",
+          "width": 2560,
+          "webp": "Balon-large-2x.webp",
+          "fallback": "Balon-large-2x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "1x",
+          "width": 1920,
+          "webp": "Balon-xlarge-1x.webp",
+          "fallback": "Balon-xlarge-1x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "2x",
+          "width": 3840,
+          "webp": "Balon-xlarge-2x.webp",
+          "fallback": "Balon-xlarge-2x.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Campo grande",
+      "original": "Campo grande.jpg",
+      "description": "Campo grande",
+      "variants": [
+        {
+          "label": "small",
+          "density": "1x",
+          "width": 320,
+          "webp": "Campo grande-small-1x.webp",
+          "fallback": "Campo grande-small-1x.jpg"
+        },
+        {
+          "label": "small",
+          "density": "2x",
+          "width": 640,
+          "webp": "Campo grande-small-2x.webp",
+          "fallback": "Campo grande-small-2x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "1x",
+          "width": 640,
+          "webp": "Campo grande-medium-1x.webp",
+          "fallback": "Campo grande-medium-1x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "2x",
+          "width": 1280,
+          "webp": "Campo grande-medium-2x.webp",
+          "fallback": "Campo grande-medium-2x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "1x",
+          "width": 1280,
+          "webp": "Campo grande-large-1x.webp",
+          "fallback": "Campo grande-large-1x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "2x",
+          "width": 2560,
+          "webp": "Campo grande-large-2x.webp",
+          "fallback": "Campo grande-large-2x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "1x",
+          "width": 1920,
+          "webp": "Campo grande-xlarge-1x.webp",
+          "fallback": "Campo grande-xlarge-1x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "2x",
+          "width": 3840,
+          "webp": "Campo grande-xlarge-2x.webp",
+          "fallback": "Campo grande-xlarge-2x.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Campo",
+      "original": "Campo.jpg",
+      "description": "Campo",
+      "variants": [
+        {
+          "label": "small",
+          "density": "1x",
+          "width": 320,
+          "webp": "Campo-small-1x.webp",
+          "fallback": "Campo-small-1x.jpg"
+        },
+        {
+          "label": "small",
+          "density": "2x",
+          "width": 640,
+          "webp": "Campo-small-2x.webp",
+          "fallback": "Campo-small-2x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "1x",
+          "width": 640,
+          "webp": "Campo-medium-1x.webp",
+          "fallback": "Campo-medium-1x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "2x",
+          "width": 1280,
+          "webp": "Campo-medium-2x.webp",
+          "fallback": "Campo-medium-2x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "1x",
+          "width": 1280,
+          "webp": "Campo-large-1x.webp",
+          "fallback": "Campo-large-1x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "2x",
+          "width": 2560,
+          "webp": "Campo-large-2x.webp",
+          "fallback": "Campo-large-2x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "1x",
+          "width": 1920,
+          "webp": "Campo-xlarge-1x.webp",
+          "fallback": "Campo-xlarge-1x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "2x",
+          "width": 3840,
+          "webp": "Campo-xlarge-2x.webp",
+          "fallback": "Campo-xlarge-2x.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Cortando cesped",
+      "original": "Cortando cesped.jpg",
+      "description": "Cortando cesped",
+      "variants": [
+        {
+          "label": "small",
+          "density": "1x",
+          "width": 320,
+          "webp": "Cortando cesped-small-1x.webp",
+          "fallback": "Cortando cesped-small-1x.jpg"
+        },
+        {
+          "label": "small",
+          "density": "2x",
+          "width": 640,
+          "webp": "Cortando cesped-small-2x.webp",
+          "fallback": "Cortando cesped-small-2x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "1x",
+          "width": 640,
+          "webp": "Cortando cesped-medium-1x.webp",
+          "fallback": "Cortando cesped-medium-1x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "2x",
+          "width": 1280,
+          "webp": "Cortando cesped-medium-2x.webp",
+          "fallback": "Cortando cesped-medium-2x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "1x",
+          "width": 1280,
+          "webp": "Cortando cesped-large-1x.webp",
+          "fallback": "Cortando cesped-large-1x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "2x",
+          "width": 2560,
+          "webp": "Cortando cesped-large-2x.webp",
+          "fallback": "Cortando cesped-large-2x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "1x",
+          "width": 1920,
+          "webp": "Cortando cesped-xlarge-1x.webp",
+          "fallback": "Cortando cesped-xlarge-1x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "2x",
+          "width": 3840,
+          "webp": "Cortando cesped-xlarge-2x.webp",
+          "fallback": "Cortando cesped-xlarge-2x.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jugador españa",
+      "original": "Jugador españa.jpg",
+      "description": "Jugador españa",
+      "variants": [
+        {
+          "label": "small",
+          "density": "1x",
+          "width": 320,
+          "webp": "Jugador españa-small-1x.webp",
+          "fallback": "Jugador españa-small-1x.jpg"
+        },
+        {
+          "label": "small",
+          "density": "2x",
+          "width": 640,
+          "webp": "Jugador españa-small-2x.webp",
+          "fallback": "Jugador españa-small-2x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "1x",
+          "width": 640,
+          "webp": "Jugador españa-medium-1x.webp",
+          "fallback": "Jugador españa-medium-1x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "2x",
+          "width": 1280,
+          "webp": "Jugador españa-medium-2x.webp",
+          "fallback": "Jugador españa-medium-2x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "1x",
+          "width": 1280,
+          "webp": "Jugador españa-large-1x.webp",
+          "fallback": "Jugador españa-large-1x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "2x",
+          "width": 2560,
+          "webp": "Jugador españa-large-2x.webp",
+          "fallback": "Jugador españa-large-2x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "1x",
+          "width": 1920,
+          "webp": "Jugador españa-xlarge-1x.webp",
+          "fallback": "Jugador españa-xlarge-1x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "2x",
+          "width": 3840,
+          "webp": "Jugador españa-xlarge-2x.webp",
+          "fallback": "Jugador españa-xlarge-2x.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jugador",
+      "original": "Jugador.jpg",
+      "description": "Jugador",
+      "variants": [
+        {
+          "label": "small",
+          "density": "1x",
+          "width": 320,
+          "webp": "Jugador-small-1x.webp",
+          "fallback": "Jugador-small-1x.jpg"
+        },
+        {
+          "label": "small",
+          "density": "2x",
+          "width": 640,
+          "webp": "Jugador-small-2x.webp",
+          "fallback": "Jugador-small-2x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "1x",
+          "width": 640,
+          "webp": "Jugador-medium-1x.webp",
+          "fallback": "Jugador-medium-1x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "2x",
+          "width": 1280,
+          "webp": "Jugador-medium-2x.webp",
+          "fallback": "Jugador-medium-2x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "1x",
+          "width": 1280,
+          "webp": "Jugador-large-1x.webp",
+          "fallback": "Jugador-large-1x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "2x",
+          "width": 2560,
+          "webp": "Jugador-large-2x.webp",
+          "fallback": "Jugador-large-2x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "1x",
+          "width": 1920,
+          "webp": "Jugador-xlarge-1x.webp",
+          "fallback": "Jugador-xlarge-1x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "2x",
+          "width": 3840,
+          "webp": "Jugador-xlarge-2x.webp",
+          "fallback": "Jugador-xlarge-2x.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Pele",
+      "original": "Pele.jpg",
+      "description": "Pele",
+      "variants": [
+        {
+          "label": "small",
+          "density": "1x",
+          "width": 320,
+          "webp": "Pele-small-1x.webp",
+          "fallback": "Pele-small-1x.jpg"
+        },
+        {
+          "label": "small",
+          "density": "2x",
+          "width": 640,
+          "webp": "Pele-small-2x.webp",
+          "fallback": "Pele-small-2x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "1x",
+          "width": 640,
+          "webp": "Pele-medium-1x.webp",
+          "fallback": "Pele-medium-1x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "2x",
+          "width": 1280,
+          "webp": "Pele-medium-2x.webp",
+          "fallback": "Pele-medium-2x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "1x",
+          "width": 1280,
+          "webp": "Pele-large-1x.webp",
+          "fallback": "Pele-large-1x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "2x",
+          "width": 2560,
+          "webp": "Pele-large-2x.webp",
+          "fallback": "Pele-large-2x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "1x",
+          "width": 1920,
+          "webp": "Pele-xlarge-1x.webp",
+          "fallback": "Pele-xlarge-1x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "2x",
+          "width": 3840,
+          "webp": "Pele-xlarge-2x.webp",
+          "fallback": "Pele-xlarge-2x.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Portero",
+      "original": "Portero.jpg",
+      "description": "Portero",
+      "variants": [
+        {
+          "label": "small",
+          "density": "1x",
+          "width": 320,
+          "webp": "Portero-small-1x.webp",
+          "fallback": "Portero-small-1x.jpg"
+        },
+        {
+          "label": "small",
+          "density": "2x",
+          "width": 640,
+          "webp": "Portero-small-2x.webp",
+          "fallback": "Portero-small-2x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "1x",
+          "width": 640,
+          "webp": "Portero-medium-1x.webp",
+          "fallback": "Portero-medium-1x.jpg"
+        },
+        {
+          "label": "medium",
+          "density": "2x",
+          "width": 1280,
+          "webp": "Portero-medium-2x.webp",
+          "fallback": "Portero-medium-2x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "1x",
+          "width": 1280,
+          "webp": "Portero-large-1x.webp",
+          "fallback": "Portero-large-1x.jpg"
+        },
+        {
+          "label": "large",
+          "density": "2x",
+          "width": 2560,
+          "webp": "Portero-large-2x.webp",
+          "fallback": "Portero-large-2x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "1x",
+          "width": 1920,
+          "webp": "Portero-xlarge-1x.webp",
+          "fallback": "Portero-xlarge-1x.jpg"
+        },
+        {
+          "label": "xlarge",
+          "density": "2x",
+          "width": 3840,
+          "webp": "Portero-xlarge-2x.webp",
+          "fallback": "Portero-xlarge-2x.jpg"
+        }
+      ]
+    }
+  ]
+}
